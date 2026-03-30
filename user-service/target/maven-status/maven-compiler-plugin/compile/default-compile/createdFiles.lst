@@ -1,0 +1,15 @@
+com\ecommerce\userservice\entity\User.class
+com\ecommerce\userservice\UserServiceApplication.class
+com\ecommerce\userservice\dto\LoginRequest.class
+com\ecommerce\userservice\security\JwtFilter.class
+com\ecommerce\userservice\security\SecurityConfig.class
+com\ecommerce\userservice\controller\UserController.class
+com\ecommerce\userservice\exception\UserAlreadyExistsException.class
+com\ecommerce\userservice\dto\RegisterRequest.class
+com\ecommerce\userservice\entity\User$Role.class
+com\ecommerce\userservice\exception\GlobalExceptionHandler.class
+com\ecommerce\userservice\dto\AuthResponse.class
+com\ecommerce\userservice\entity\User$UserBuilder.class
+com\ecommerce\userservice\repository\UserRepository.class
+com\ecommerce\userservice\security\JwtUtil.class
+com\ecommerce\userservice\service\UserService.class

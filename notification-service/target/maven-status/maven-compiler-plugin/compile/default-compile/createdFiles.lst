@@ -1,0 +1,5 @@
+com\ecommerce\notificationservice\NotificationServiceApplication.class
+com\ecommerce\notificationservice\config\KafkaConsumerConfig.class
+com\ecommerce\notificationservice\kafka\OrderEventConsumer.class
+com\ecommerce\notificationservice\event\OrderPlacedEvent$OrderPlacedEventBuilder.class
+com\ecommerce\notificationservice\event\OrderPlacedEvent.class

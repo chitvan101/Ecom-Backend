@@ -1,0 +1,14 @@
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\dto\OrderRequest.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\event\OrderPlacedEvent.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\service\OrderService.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\controller\OrderController.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\entity\Order.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\entity\OrderItem.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\config\KafkaConfig.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\kafka\OrderEventProducer.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\repository\OrderRepository.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\dto\OrderItemRequest.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\client\ProductClient.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\exception\GlobalExceptionHandler.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\exception\OrderNotFoundException.java
+Y:\New folder (3)\ecommerce-microservices\order-service\src\main\java\com\ecommerce\orderservice\OrderServiceApplication.java
