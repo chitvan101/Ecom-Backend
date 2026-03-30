@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS user_db;
+CREATE DATABASE IF NOT EXISTS product_db;
+CREATE DATABASE IF NOT EXISTS order_db;
+
+GRANT ALL PRIVILEGES ON user_db.* TO 'ecom_user'@'%';
+GRANT ALL PRIVILEGES ON product_db.* TO 'ecom_user'@'%';
+GRANT ALL PRIVILEGES ON order_db.* TO 'ecom_user'@'%';
+FLUSH PRIVILEGES;
